@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Winterflood Booking System</title>
+
+</head>
+<body>
+    <h1>Winterflood Booking System</h1>
+
+    <form id="bookingForm">
+        <input type="hidden" id="bookingId" />
+        <input type="text" id="customerName" placeholder="Customer Name" required />
+        <input type="text" id="bookingType" placeholder="Booking Type (e.g. Apartment, Car)" required />
+        <input type="date" id="startDate" name="startDate" required>
+        <input type="date" id="endDate" required />
+        <button type="submit" id="submitButton">Add Booking</button>
+        <button type="button" id="cancelButton" style="display:none;">Cancel Edit</button>
+    </form>
+
+    <ul id="bookingList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

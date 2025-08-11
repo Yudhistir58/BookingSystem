@@ -1,0 +1,53 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+}
+
+form > input, form > button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin: 0.5rem 0;
+    padding: 1rem;
+    border-radius: 4px;
+    box-shadow: 0 0 4px #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button.deleteButton {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 0.3rem 0.7rem;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+    button.deleteButton:hover {
+        background: #c9302c;
+    }
+
+button.editButton {
+    margin-right: 8px;
+    cursor: pointer;
+}
